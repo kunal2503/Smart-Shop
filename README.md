@@ -1,4 +1,23 @@
-# 🛒 Smart Shop
+<div align="center">
+
+# 🛒 Smart Buy | Smart Shop
+### Full-stack e-commerce platform
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+</div>
+
+---
+
+## ✨ Project highlights
+
+- Browse and search products, manage carts and complete checkout flows.
+- Design REST APIs for products, orders, accounts and addresses.
+- Protect user accounts and orders with JWT authentication and authorization.
+- Verify payments server-side and confirm orders.
+
+## 📖 Technical documentation
+
 
 ![Smart Shop Banner](https://via.placeholder.com/1000x250?text=Smart+Shop+-+Smart+Ecommerce+Platform)
 
